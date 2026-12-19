@@ -1,0 +1,259 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8fc;
+    color: #24213b;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 9%;
+    background: white;
+}
+
+.logo {
+    color: #7359cf;
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #55516a;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #7359cf;
+}
+
+.hero {
+    min-height: 580px;
+    padding: 80px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(120deg, #f8f8fc, #eeebff);
+}
+
+.tag {
+    color: #8269d5;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #8065d6;
+}
+
+.hero p {
+    color: #77738b;
+    line-height: 1.8;
+    max-width: 430px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #8065d6;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.button:hover {
+    background: #6249b5;
+    transform: translateY(-4px);
+}
+
+.hero-art {
+    width: 300px;
+    height: 300px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.circle {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8065d6, #c0aaff);
+    box-shadow: 0 25px 60px #8065d655;
+}
+
+.floating-card {
+    position: absolute;
+    bottom: 10px;
+    left: -30px;
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px #27204a18;
+}
+
+.floating-card span {
+    color: #8065d6;
+    font-size: 28px;
+}
+
+.floating-card h3 {
+    margin: 8px 0;
+}
+
+.floating-card p {
+    font-size: 12px;
+    color: #888;
+}
+
+.about,
+.projects,
+.contact {
+    padding: 90px 9%;
+    text-align: center;
+}
+
+.about h2,
+.projects h2,
+.contact h2 {
+    font-size: 35px;
+    margin: 18px 0;
+}
+
+.about p {
+    max-width: 600px;
+    margin: auto;
+    color: #77738b;
+    line-height: 1.9;
+}
+
+.projects {
+    background: white;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.project-card {
+    padding: 28px;
+    border: 1px solid #eeeaf8;
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px #27204a12;
+}
+
+.project-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    background: #eeeaff;
+    color: #8065d6;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.project-card span {
+    color: #8065d6;
+    font-size: 12px;
+}
+
+.contact {
+    background: #f0edff;
+}
+
+.contact p {
+    color: #77738b;
+    margin-bottom: 25px;
+}
+
+footer {
+    background: #24213b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-art {
+        transform: scale(.85);
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about h2,
+    .projects h2,
+    .contact h2 {
+        font-size: 27px;
+    }
+}
